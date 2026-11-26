@@ -1,10 +1,10 @@
 # PiPhop Roeung · Netlify
 
-This branch redesigns the existing DramaVerse frontend. The original movie IDs, prices, Supabase configuration and checkout RPC contracts are retained. The logo is SVG with live Khmer text in Kantumruy Pro; the hero is newly generated fictional cinematic artwork.
+This branch redesigns the existing PIPHOP ROEUNG frontend. The original movie IDs, prices, Supabase configuration and checkout RPC contracts are retained. The logo is SVG with live Khmer text in Kantumruy Pro; the hero is newly generated fictional cinematic artwork.
 
 ## Deploy
 
-1. In Netlify, import `lensbykai-bit/DramaVerse` and select `feat/piphop-roeung-netlify` to preview this version, or merge its PR before using `main`.
+1. In Netlify, import `lensbykai-bit/PIPHOP ROEUNG` and select `feat/piphop-roeung-netlify` to preview this version, or merge its PR before using `main`.
 2. `netlify.toml` sets build command `node scripts/build.mjs` and publish folder `dist`. No npm installation is required.
 3. Add the deployed `/admin.html` URL to the existing Supabase Auth redirect allowlist. Admin redirects now use the current host.
 4. Open the homepage and verify the catalog and checkout against the actual backend before accepting purchases.

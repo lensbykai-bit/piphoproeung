@@ -1,7 +1,7 @@
 {
   "settings": {
     "telegramUrl": "https://t.me/",
-    "siteName": "DramaVerse"
+    "siteName": "PIPHOP ROEUNG"
   },
   "movies": [
     {
@@ -16,7 +16,7 @@
       "price": "2,000៛",
       "rating": 4.9,
       "episode": "រឿងពេញ",
-      "description": "រឿង AI ថ្មីសម្រាប់ DramaVerse។ អ្នកអាចកែចំណងជើង ព័ត៌មាន និងតំណមើលរឿងនៅក្នុង data/movies.json។",
+      "description": "រឿង AI ថ្មីសម្រាប់ PIPHOP ROEUNG។ អ្នកអាចកែចំណងជើង ព័ត៌មាន និងតំណមើលរឿងនៅក្នុង data/movies.json។",
       "poster": ""
     },
     {
@@ -113,7 +113,7 @@
       "price": "2,500៛",
       "rating": 4.7,
       "episode": "ភាគ 1 - 90",
-      "description": "រឿង AI ពេញនិយមសម្រាប់បង្ហាញជាគំរូក្នុង DramaVerse។",
+      "description": "រឿង AI ពេញនិយមសម្រាប់បង្ហាញជាគំរូក្នុង PIPHOP ROEUNG។",
       "poster": ""
     },
     {

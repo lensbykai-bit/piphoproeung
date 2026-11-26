@@ -103,7 +103,7 @@ import {
       return;
     }
 
-    box.innerHTML = `<div class="qr-empty"><b>DramaVers Pay</b><br/>${message || 'Auto KHQR មិនទាន់បានកំណត់។'}<br/>សូមបញ្ចូល Bakong Account ID នៅ Admin។</div>`;
+    box.innerHTML = `<div class="qr-empty"><b>PIPHOP ROEUNG Pay</b><br/>${message || 'Auto KHQR មិនទាន់បានកំណត់។'}<br/>សូមបញ្ចូល Bakong Account ID នៅ Admin។</div>`;
   }
 
   async function attachKhqr(md5, qr) {
@@ -120,7 +120,7 @@ import {
   async function renderAutoKhqr() {
     if (!currentOrder || !paySettings) return;
     if (currentOrder.status !== 'pending') return;
-    if (!paySettings.enabled) return staticQrFallback('DramaVers Pay ត្រូវបានបិទ។');
+    if (!paySettings.enabled) return staticQrFallback('PIPHOP ROEUNG Pay ត្រូវបានបិទ។');
 
     const accountId = String(paySettings.bakong_account_id || '').trim();
     if (!accountId) return staticQrFallback();
@@ -134,13 +134,13 @@ import {
         amount: Number(currentOrder.amount_khr || 0),
         billNumber: String(currentOrder.order_code || '').slice(0, 25),
         mobileNumber: String(paySettings.mobile_number || '').trim(),
-        storeLabel: String(paySettings.store_label || 'DramaVerse').slice(0, 25),
+        storeLabel: String(paySettings.store_label || 'PIPHOP ROEUNG').slice(0, 25),
         terminalLabel: String(paySettings.terminal_label || 'Web').slice(0, 25),
         expirationTimestamp: new Date(currentOrder.expires_at).getTime(),
         merchantCategoryCode: String(paySettings.merchant_category_code || '5999')
       };
 
-      const merchantName = String(paySettings.merchant_name || 'DramaVerse').trim();
+      const merchantName = String(paySettings.merchant_name || 'PIPHOP ROEUNG').trim();
       const merchantCity = String(paySettings.merchant_city || 'PHNOM PENH').trim();
       const khqr = new BakongKHQRClass();
       let response;
@@ -260,7 +260,7 @@ import {
       currentOrder = order;
       $('checkout').hidden = false;
       $('errorBox').hidden = true;
-      $('movieTitle').textContent = order.movie_title || 'DramaVerse';
+      $('movieTitle').textContent = order.movie_title || 'PIPHOP ROEUNG';
       $('amount').textContent = money(order.amount_khr);
       $('orderCode').textContent = order.order_code || '—';
 

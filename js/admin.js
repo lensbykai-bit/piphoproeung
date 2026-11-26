@@ -155,7 +155,7 @@
       .maybeSingle();
 
     if (error || !data) return;
-    $('siteName').value = data.site_name || 'DramaVerse';
+    $('siteName').value = data.site_name || 'PIPHOP ROEUNG';
     $('telegramUrl').value = data.telegram_url || '';
     $('heroBadge').value = data.hero_badge || '';
     $('heroTitle').value = data.hero_title || '';
@@ -167,7 +167,7 @@
     event.preventDefault();
     clearStatus();
     const payload = {
-      site_name: $('siteName').value.trim() || 'DramaVerse',
+      site_name: $('siteName').value.trim() || 'PIPHOP ROEUNG',
       telegram_url: $('telegramUrl').value.trim(),
       hero_badge: $('heroBadge').value.trim(),
       hero_title: $('heroTitle').value.trim(),
@@ -199,7 +199,7 @@
     const bakong = bakongResult.data || {};
 
     $('bakongAccountId').value = bakong.account_id || '';
-    $('bakongMerchantName').value = bakong.merchant_name || 'DramaVerse';
+    $('bakongMerchantName').value = bakong.merchant_name || 'PIPHOP ROEUNG';
     $('bakongMerchantCity').value = bakong.merchant_city || 'PHNOM PENH';
     $('bakongExpiryMinutes').value = publicData.khqr_expiry_minutes || 15;
     $('bakongAutoEnabled').checked = bakong.enabled !== false;
@@ -211,7 +211,7 @@
     clearStatus();
 
     const accountId = $('bakongAccountId').value.trim();
-    const merchantName = $('bakongMerchantName').value.trim() || 'DramaVerse';
+    const merchantName = $('bakongMerchantName').value.trim() || 'PIPHOP ROEUNG';
     const merchantCity = $('bakongMerchantCity').value.trim() || 'PHNOM PENH';
     const expiry = Math.min(60, Math.max(1, Number($('bakongExpiryMinutes').value || 15)));
     const enabled = $('bakongAutoEnabled').checked;
@@ -228,7 +228,7 @@
       bakong_account_id: accountId,
       merchant_name: merchantName,
       merchant_city: merchantCity,
-      store_label: 'DramaVerse',
+      store_label: 'PIPHOP ROEUNG',
       terminal_label: 'WEB',
       merchant_category_code: '5999',
       khqr_expiry_minutes: expiry,

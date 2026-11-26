@@ -1,5 +1,5 @@
 (() => {
-  const db = window.dvSupabase;
+  const db = null; // Local-only preview.
   const searchInput = document.getElementById('searchInput');
   const movieGrid = document.getElementById('movieGrid');
   const popularGrid = document.getElementById('popularGrid');
@@ -389,8 +389,8 @@
     previousFocus = document.activeElement;
     document.getElementById('checkoutMessage').textContent = fallbackMode ? 'កំពុងបង្ហាញទិន្នន័យគំរូ។ ការទូទាត់មិនទាន់អាចប្រើបានទេ។' : '';
     const poster = document.getElementById('modalPoster');
-    document.getElementById('modalTitle').textContent = movie.title || 'DramaVerse';
-    document.getElementById('modalBadge').textContent = movie.badge || 'DramaVerse';
+    document.getElementById('modalTitle').textContent = movie.title || 'PIPHOP ROEUNG';
+    document.getElementById('modalBadge').textContent = movie.badge || 'PIPHOP ROEUNG';
     document.getElementById('modalRating').textContent = movie.rating ? `★ ${movie.rating}` : '';
     document.getElementById('modalEpisode').textContent = movie.episode || 'រឿងពេញ';
     document.getElementById('modalDescription').textContent = movie.description || '';
@@ -403,10 +403,10 @@
     }
 
     const watchBtn = document.getElementById('modalWatch');
-    watchBtn.disabled = fallbackMode || !db;
+    watchBtn.disabled = true;
     watchBtn.textContent = fallbackMode ? 'ទិន្នន័យគំរូ · មិនអាចទិញបាន' : 'ទិញរឿងតាម KHQR';
     watchBtn.onclick = async () => {
-      if (!db || fallbackMode) return;
+      return; // Checkout disabled.
       const original = watchBtn.textContent;
       watchBtn.disabled = true;
       watchBtn.textContent = 'កំពុងបង្កើត Order...';
